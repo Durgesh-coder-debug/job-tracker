@@ -2,7 +2,7 @@
 
 A job application tracker with accounts. Sign up, log in, and manage your applications on a Kanban board (Wishlist, Applied, Interview, Offer, Rejected) that syncs across devices. Built with React, Vite and Supabase.
 
-**Live demo:** _add your Vercel / Netlify link here after deploying_
+**Live demo:** [Vercel](https://job-tracker-green-five.vercel.app) | [Netlify](https://durgesh-job-tracker.netlify.app)
 
 ## Features
 
@@ -49,8 +49,8 @@ The repo already contains `vercel.json` and `netlify.toml` (build settings and s
    git remote add origin https://github.com/<your-username>/job-tracker.git
    git push -u origin main
    ```
-2. **Vercel:** Add New, Project, import the repo. **Before clicking Deploy**, open *Environment Variables* and add `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY`. Then Deploy.
-3. **Netlify:** Add new site, Import an existing project, pick the repo. Under *Environment variables* add the same two values, then Deploy.
+2. **Vercel:** Add New, Project, import the repo. **Before clicking Deploy**, open _Environment Variables_ and add `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY`. Then Deploy.
+3. **Netlify:** Add new site, Import an existing project, pick the repo. Under _Environment variables_ add the same two values, then Deploy.
 4. In Supabase, open **Authentication, URL Configuration**. Set **Site URL** to your main live URL and add every live URL plus `http://localhost:5173` under **Redirect URLs**. This makes email confirmation links return to the right place.
 
 Vite bakes environment variables into the build, so if you add or change them after deploying you must **redeploy** for the change to take effect.
